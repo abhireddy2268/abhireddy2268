@@ -83,6 +83,29 @@ A responsive landing page designed using HTML and CSS with a modern user interfa
 
 🔗 **https://abhireddy2268.github.io/portfolio1/**
 
+## 🚀 TokenPilot – AI Model Cost Optimizer
+
+A React and TypeScript-based web application that helps users compare AI model costs, estimate potential savings, and select cost-effective AI models for different workloads.
+
+**Key Features:**
+- Compare AI models based on input and output pricing.
+- Estimate potential cost savings.
+- Intelligent model routing recommendations.
+- Save workload configurations using LocalStorage.
+- Responsive and user-friendly dashboard.
+
+**Technologies Used:**
+- React.js
+- TypeScript
+- Vite
+- Material UI (MUI)
+- LocalStorage
+- Vitest
+
+🌐 **Live Demo:** https://tokenpilot-beta.vercel.app/
+
+💻 **GitHub Repository:** https://github.com/abhireddy2268/tokenpilot
+
 ---
 
 # ☁️ Certifications

@@ -77,7 +77,6 @@ A web application to manage income and expenses with a clean and responsive inte
 A responsive landing page designed using HTML and CSS with a modern user interface.
 
 ---
-## Token 
 
 ## 🌐 Personal Portfolio
 
